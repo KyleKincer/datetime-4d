@@ -1,0 +1,712 @@
+{
+	"_method_": {},
+	"cs.DateTime": {
+		"DateTime": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"Duration": {
+			"new()": {
+				"Syntax": "**.new**( *deltaMs* : Variant )",
+				"Params": [
+					[
+						"deltaMs",
+						"Variant",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		}
+	},
+	"DateTime": {
+		"isBefore()": {
+			"Syntax": "**.isBefore**( *other* : cs.DateTime.DateTime ) : Boolean",
+			"Params": [
+				[
+					"other",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"minusDuration()": {
+			"Syntax": "**.minusDuration**( *duration* : cs.DateTime.Duration )->newDt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"duration",
+					"cs.DateTime.Duration",
+					"->"
+				],
+				[
+					"newDt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusDays()": {
+			"Syntax": "**.plusDays**( *n* : Integer )->newDt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"n",
+					"Integer",
+					"->"
+				],
+				[
+					"newDt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusHours()": {
+			"Syntax": "**.plusHours**( *n* : Integer ) : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"n",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"equals()": {
+			"Syntax": "**.equals**( *other* : cs.DateTime.DateTime ) : Boolean",
+			"Params": [
+				[
+					"other",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusDuration()": {
+			"Syntax": "**.plusDuration**( *duration* : cs.DateTime.Duration )->newDt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"duration",
+					"cs.DateTime.Duration",
+					"->"
+				],
+				[
+					"newDt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toEpochSeconds()": {
+			"Syntax": "**.toEpochSeconds**()->s : Integer",
+			"Params": [
+				[
+					"s",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"isAfter()": {
+			"Syntax": "**.isAfter**( *other* : cs.DateTime.DateTime ) : Boolean",
+			"Params": [
+				[
+					"other",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toLocalTime()": {
+			"Syntax": "**.toLocalTime**()->localTime : Time",
+			"Params": [
+				[
+					"localTime",
+					"Time",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toISOString()": {
+			"Syntax": "**.toISOString**()->txt : Text",
+			"Params": [
+				[
+					"txt",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fromEpochMilliseconds()": {
+			"Syntax": "**.fromEpochMilliseconds**( *ms* : Real )->dt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"ms",
+					"Real",
+					"->"
+				],
+				[
+					"dt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get dayNumber()": {
+			"Syntax": "**.get dayNumber**() : Integer",
+			"Params": [
+				[
+					"",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusMinutes()": {
+			"Syntax": "**.plusMinutes**( *n* : Integer ) : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"n",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusSeconds()": {
+			"Syntax": "**.plusSeconds**( *n* : Integer ) : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"n",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get millisecond()": {
+			"Syntax": "**.get millisecond**()->ms : Integer",
+			"Params": [
+				[
+					"ms",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get seconds()": {
+			"Syntax": "**.get seconds**()->s : Integer",
+			"Params": [
+				[
+					"s",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get minutes()": {
+			"Syntax": "**.get minutes**()->min : Integer",
+			"Params": [
+				[
+					"min",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toISODate()": {
+			"Syntax": "**.toISODate**()->txt : Text",
+			"Params": [
+				[
+					"txt",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get dayOf()": {
+			"Syntax": "**.get dayOf**() : Integer",
+			"Params": [
+				[
+					"",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get hours()": {
+			"Syntax": "**.get hours**()->h : Integer",
+			"Params": [
+				[
+					"h",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get day()": {
+			"Syntax": "**.get day**()->d : Integer",
+			"Params": [
+				[
+					"d",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"now()": {
+			"Syntax": "**.now**() : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get year()": {
+			"Syntax": "**.get year**()->y : Integer",
+			"Params": [
+				[
+					"y",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"minus()": {
+			"Syntax": "**.minus**( *other* : cs.DateTime.DateTime )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"other",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toEpochMs()": {
+			"Syntax": "**.toEpochMs**()->ms : Real",
+			"Params": [
+				[
+					"ms",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get month()": {
+			"Syntax": "**.get month**()->m : Integer",
+			"Params": [
+				[
+					"m",
+					"Integer",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toLocalDate()": {
+			"Syntax": "**.toLocalDate**()->localDate : Date",
+			"Params": [
+				[
+					"localDate",
+					"Date",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fromLocal()": {
+			"Syntax": "**.fromLocal**( *localDate* : Date; *localTime* : Time; *millisecond* : Integer )->dt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"localDate",
+					"Date",
+					"->"
+				],
+				[
+					"localTime",
+					"Time",
+					"->"
+				],
+				[
+					"millisecond",
+					"Integer",
+					"->"
+				],
+				[
+					"dt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toISOTime()": {
+			"Syntax": "**.toISOTime**()->txt : Text",
+			"Params": [
+				[
+					"txt",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"plusMilliseconds()": {
+			"Syntax": "**.plusMilliseconds**( *n* : Real ) : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"n",
+					"Real",
+					"->"
+				],
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fromUTCParts()": {
+			"Syntax": "**.fromUTCParts**( *year* : Integer; *month* : Integer; *day* : Integer; *hours* : Integer; *minutes* : Integer; *seconds* : Integer; *millisecond* : Integer ) : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"year",
+					"Integer",
+					"->"
+				],
+				[
+					"month",
+					"Integer",
+					"->"
+				],
+				[
+					"day",
+					"Integer",
+					"->"
+				],
+				[
+					"hours",
+					"Integer",
+					"->"
+				],
+				[
+					"minutes",
+					"Integer",
+					"->"
+				],
+				[
+					"seconds",
+					"Integer",
+					"->"
+				],
+				[
+					"millisecond",
+					"Integer",
+					"->"
+				],
+				[
+					"",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"compareTo()": {
+			"Syntax": "**.compareTo**( *other* : cs.DateTime.DateTime )->delta : Real",
+			"Params": [
+				[
+					"other",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"delta",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fromIsoUtcString()": {
+			"Syntax": "**.fromIsoUtcString**( *isoString* : Text )->dt : cs.DateTime.DateTime",
+			"Params": [
+				[
+					"isoString",
+					"Text",
+					"->"
+				],
+				[
+					"dt",
+					"cs.DateTime.DateTime",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"epochMs": {
+			"Syntax": "epochMs : Real"
+		}
+	},
+	"Duration": {
+		"get minutes()": {
+			"Syntax": "**.get minutes**()->val : Real",
+			"Params": [
+				[
+					"val",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get ticks()": {
+			"Syntax": "**.get ticks**()->val : Real",
+			"Params": [
+				[
+					"val",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get days()": {
+			"Syntax": "**.get days**()->val : Real",
+			"Params": [
+				[
+					"val",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"abs()": {
+			"Syntax": "**.abs**()->newDur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"newDur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get seconds()": {
+			"Syntax": "**.get seconds**()->val : Real",
+			"Params": [
+				[
+					"val",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ofTicks()": {
+			"Syntax": "**.ofTicks**( *numTicks* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"numTicks",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"get hours()": {
+			"Syntax": "**.get hours**()->val : Real",
+			"Params": [
+				[
+					"val",
+					"Real",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ofSeconds()": {
+			"Syntax": "**.ofSeconds**( *numSeconds* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"numSeconds",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ofMinutes()": {
+			"Syntax": "**.ofMinutes**( *numMinutes* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"numMinutes",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"toString()": {
+			"Syntax": "**.toString**()->txt : Text",
+			"Params": [
+				[
+					"txt",
+					"Text",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"between()": {
+			"Syntax": "**.between**( *startInclusive* : cs.DateTime.DateTime; *endExclusive* : cs.DateTime.DateTime )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"startInclusive",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"endExclusive",
+					"cs.DateTime.DateTime",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ofHours()": {
+			"Syntax": "**.ofHours**( *numHours* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"numHours",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ofDays()": {
+			"Syntax": "**.ofDays**( *numDays* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"numDays",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"fromMilliseconds()": {
+			"Syntax": "**.fromMilliseconds**( *ms* : Real )->dur : cs.DateTime.Duration",
+			"Params": [
+				[
+					"ms",
+					"Real",
+					"->"
+				],
+				[
+					"dur",
+					"cs.DateTime.Duration",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"totalMilliseconds": {
+			"Syntax": "totalMilliseconds : Real"
+		}
+	}
+}

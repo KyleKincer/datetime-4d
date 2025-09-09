@@ -1,0 +1,9 @@
+datetime-4d/Data/*
+datetime-4d/Project/DerivedData/*
+datetime-4d/Project/Trash/*
+datetime-4d/userPreferences.*
+datetime-4d/Settings/buildApp.4DSettings
+datetime-4d/Libraries/lib4d-arm64.dylib
+datetime-4d/Components/*
+datetime-4d_Build/*
+.vscode/*
